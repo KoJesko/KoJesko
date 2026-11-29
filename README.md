@@ -11,7 +11,7 @@
 ## 👋 Hey, I'm Ari
 
 <!-- ✏️ Ari: rewrite this paragraph in your own voice. It's the only part of the page that's really "you". -->
-I'm a CS grad student and the founder of **[Intentioned.tech](https://intentioned.tech)**. Most of what's here started as something on my own machine that annoyed me enough to fix properly: trucking sims that won't run in VR on Linux, a router that leaves bandwidth on the table, or wanting to talk to my coding agent instead of typing.
+I'm a CS grad student and the founder of **[Intentioned.tech](https://intentioned.tech)**. Most of what's here started as something on my own machine that annoyed me enough to fix properly: trucking sims that won't run in VR on Linux, a router that leaves bandwidth on the table, or wanting to talk to my coding agent instead of typing. I am willing to answer any question or concern about my code and what it does before you run it.
 
 ## 🚚 Featured projects
 
