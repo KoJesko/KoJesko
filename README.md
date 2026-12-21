@@ -19,6 +19,7 @@ I'm a CS grad student and the founder of **[Intentioned.tech](https://intentione
 |:-:|---|---|
 | 🦀 | **[PlasmaTrack](https://github.com/KoJesko/PlasmaTrack-Dev)** + **[Bot](https://github.com/KoJesko/PlasmaTrack-Bot)** | Job tracker for ETS2 and ATS. A game plugin streams telemetry, a client uploads it, the server rebuilds and scores each job with server-side anti-cheat, and a Discord bot handles everything players and moderators see. |
 | 🎙️ | **[VoiceCode](https://github.com/KoJesko/VoiceCode)** | Talk to Claude Code from a Discord voice channel. Parakeet STT in, Kokoro TTS out, and all inference runs locally. |
+| 🎵 | **[EtsNowPlaying](https://github.com/KoJesko/EtsNowPlaying)** | What you're listening to, on your truck's infotainment screen in ETS2/ATS: the in-game radio, Spotify and other players. 2.0 is rebuilt on CoachNowPlaying, doesn't touch game code, keeps the backup camera working and adds the ATS Road Trip cars. |
 | 🥽 | **[truckvr](https://github.com/KoJesko/truckersmp-vr-linux)** | ETS2/ATS in VR on Linux, streamed to a standalone headset with WiVRn over OpenXR. One script handles both games, with or without TruckersMP, and needs no SteamVR. |
 | 🍰 | **[cake-turbo](https://github.com/KoJesko/cake-turbo)** | Aggressive CAKE autorate for OpenWrt, for fixed-rate links the ISP overprovisions by up to 2x. |
 | 🗺️ | **[ProjectedMaps](https://github.com/KoJesko/ProjectedMaps)** | The projection follows the task: a navigation-layer demo that measures distortion live from each projection's Jacobian. |
@@ -30,7 +31,7 @@ I'm a CS grad student and the founder of **[Intentioned.tech](https://intentione
 - [stl-yad15-fix](https://github.com/KoJesko/stl-yad15-fix): brings back SteamTinkerLaunch's menus, which broke on Yad 15
 - [ets2-local-radio](https://github.com/KoJesko/ets2-local-radio): ETS2/ATS Local Radio with a native Linux version (native game and Proton/TruckersMP)
 - [CoachNowPlaying](https://github.com/KoJesko/CoachNowPlaying): Linux/Proton build of the coach infotainment plugin, showing system now-playing (MPRIS) and Local Radio songs
-- [ets2-ats-graphics-setup](https://github.com/KoJesko/ets2-ats-graphics-setup): one script to install, switch or remove ReShade, Snowymoon and DLSS for ETS2/ATS, HaulMP included
+- [ets2-ats-graphics-setup](https://github.com/KoJesko/ets2-ats-graphics-setup) *(abandoned)*: one script to install, switch or remove ReShade, Snowymoon and DLSS for ETS2/ATS, HaulMP included
 
 **🏎️ Mario Kart Wii**
 - [mkw-costume-installer](https://github.com/KoJesko/mkw-costume-installer): installs character mods as Retro Rewind costume slots, with voices that actually play
@@ -39,6 +40,7 @@ I'm a CS grad student and the founder of **[Intentioned.tech](https://intentione
 **🤖 Bots and tools**
 - [boostability-cli](https://github.com/KoJesko/boostability-cli): turns an assignment into a few scheduled sittings you'll actually start, planned by Claude
 - [Pointstreak-Discord-Bot](https://github.com/KoJesko/Pointstreak-Discord-Bot): tracks Pointstreak baseball games and runs prediction polls
+- [zsh-wrapped](https://github.com/KoJesko/zsh-wrapped): Spotify Wrapped for your shell history; my fork adds an animated ASCII "Wrapped" slideshow in the terminal
 - [Greek-Question-Mark-Game](https://github.com/KoJesko/Greek-Question-Mark-Game): can you tell `;` (U+037E) from `;` (U+003B)? A browser quiz
 
 **⚡ Systems and HPC**
@@ -56,6 +58,7 @@ I'm a CS grad student and the founder of **[Intentioned.tech](https://intentione
 - [REST](https://github.com/KoJesko/REST): Flask service with Python and Java clients, all tested
 - [luavectorgame](https://github.com/KoJesko/luavectorgame): LÖVE game for learning vector math
 - [Task-Organizer-Final-Project](https://github.com/KoJesko/Task-Organizer-Final-Project): Java task manager
+- [CS122FinalProject](https://github.com/KoJesko/CS122FinalProject-KoJesko-rfdino-bmangaru): two Java console simulations, a spending game and a tax filer (group project)
 
 </details>
 
