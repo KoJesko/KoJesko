@@ -18,6 +18,7 @@ I'm a CS grad student and the founder of **[Intentioned.tech](https://intentione
 |:-:|---|---|
 | 🦀 | **[PlasmaTrack](https://github.com/KoJesko/PlasmaTrack-Dev)** + **[Bot](https://github.com/KoJesko/PlasmaTrack-Bot)** | Job tracker for ETS2 and ATS. A game plugin streams telemetry, a client uploads it, the server rebuilds and scores each job with server-side anti-cheat, and a Discord bot handles everything players and moderators see. |
 | 🎙️ | **[VoiceCode](https://github.com/KoJesko/VoiceCode)** | Talk to Claude Code from a Discord voice channel. Parakeet STT in, Kokoro TTS out, and all inference runs locally. |
+| 🏁 | **[mkw-drift-coach-mcp](https://github.com/KoJesko/mkw-drift-coach-mcp)** | An MCP server that coaches your Mario Kart Wii driving with live audio cues: soft drifts, mini-turbo timing, low tricks and cuts. Runs with Wheel Wizard's native Retro Rewind on Linux and Windows. It only reads the game's memory and stays silent in online races. |
 | 🎵 | **[EtsNowPlaying](https://github.com/KoJesko/EtsNowPlaying)** | What you're listening to, on your truck's infotainment screen in ETS2/ATS: the in-game radio, Spotify and other players. 2.0 is rebuilt on CoachNowPlaying, doesn't touch game code, keeps the backup camera working and adds the ATS Road Trip cars. |
 | 🥽 | **[truckvr](https://github.com/KoJesko/truckersmp-vr-linux)** | ETS2/ATS in VR on Linux, streamed to a standalone headset with WiVRn over OpenXR. One script handles both games, with or without TruckersMP, and needs no SteamVR. |
 | 🍰 | **[cake-turbo](https://github.com/KoJesko/cake-turbo)** | Aggressive CAKE autorate for OpenWrt, for fixed-rate links the ISP overprovisions by up to 2x. |
@@ -28,8 +29,8 @@ I'm a CS grad student and the founder of **[Intentioned.tech](https://intentione
 
 **🐧 Linux gaming fixes**
 - [stl-yad15-fix](https://github.com/KoJesko/stl-yad15-fix): brings back SteamTinkerLaunch's menus, which broke on Yad 15
-- [ets2-local-radio](https://github.com/KoJesko/ets2-local-radio): ETS2/ATS Local Radio with a native Linux version (native game and Proton/TruckersMP)
-- [CoachNowPlaying](https://github.com/KoJesko/CoachNowPlaying): Linux/Proton build of the coach infotainment plugin, showing system now-playing (MPRIS) and Local Radio songs
+- [ets2-local-radio](https://github.com/KoJesko/ets2-local-radio): ETS2/ATS Local Radio with a native Linux version (native game and Proton/TruckersMP), plus now-playing info for the plugins on Windows
+- [CoachNowPlaying](https://github.com/KoJesko/CoachNowPlaying): my fork of the coach infotainment plugin, showing system now-playing and Local Radio songs on Linux/Proton and Windows
 - [ets2-ats-graphics-setup](https://github.com/KoJesko/ets2-ats-graphics-setup) *(abandoned)*: one script to install, switch or remove ReShade, Snowymoon and DLSS for ETS2/ATS, HaulMP included
 
 **🏎️ Mario Kart Wii**
